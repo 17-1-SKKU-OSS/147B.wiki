@@ -13,7 +13,7 @@ Welcome to the 147B wiki!
 *** 우리는 PIKE를 배우는 Beginner의 입장으로써 앞으로 PIKE가 초보자들에게 다가가기 위해서 어떠한 것이 추가되어야 할지에 대해서 논의할 예정입니다. ***
 
 # 팀원별 역할과 활동
-(1) 조준호 (L) : Fork, Pull Request, Coding, Search Bug history
+(1) 조준호 : Fork, Pull Request, Coding, Search Bug history
 (2) 박보규 : Coding, Search Bug History
 (3) 이동영 : 활동내역 정리, Search Bug History
 
