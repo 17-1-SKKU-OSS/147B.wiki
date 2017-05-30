@@ -17,7 +17,9 @@ Welcome to the 147B wiki!
 
 # 팀원별 역할과 활동
 (1) 조준호 : Fork, Pull Request, Coding, Search Bug history
+
 (2) 박보규 : Coding, Search Bug History
+
 (3) 이동영 : 활동내역 정리, Search Bug History
 
 # 2017. 05. 30
