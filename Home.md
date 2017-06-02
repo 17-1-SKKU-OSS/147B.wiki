@@ -36,4 +36,4 @@ Welcome to the 147B wiki!
 # 2017. 06. 02
 (1) 오늘 수행한 내용
 - STL과 유사한 기능 학습
-- ** PULL REQUEST 발송 (해당 내용은 ISSUE 참조)**
+- PULL REQUEST 발송 (해당 내용은 ISSUE 참조)
