@@ -41,6 +41,7 @@ Welcome to the 147B wiki!
 # 활동내역 3
 (1) 오늘 수행한 내용
 - PULL REQUEST 에 대한 답변 회신
+
 1. this should not be a pull-request but at an issue though even better would be to ask your questions on the mailinglist. there people will be happy to help you: http://pike.lysator.liu.se/forums/
 2. FYI: There's been a new version of the tutorial lying around since I re-made the Pike site a couple of months ago, but it never got installed on the production server. On the occasion of this pull request we'll make that happen asap so that the tutorial on the Pike site is usable.
 - 캐치와 게이지 문법을 학습
