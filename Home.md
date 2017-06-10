@@ -41,16 +41,8 @@ Welcome to the 147B wiki!
 # 활동내역 3
 (1) 오늘 수행한 내용
 - PULL REQUEST 에 대한 답변 회신
-
 1. this should not be a pull-request but at an issue though even better would be to ask your questions on the mailinglist. there people will be happy to help you: http://pike.lysator.liu.se/forums/
 2. FYI: There's been a new version of the tutorial lying around since I re-made the Pike site a couple of months ago, but it never got installed on the production server. On the occasion of this pull request we'll make that happen asap so that the tutorial on the Pike site is usable.
 - 캐치와 게이지 문법을 학습
 - 학습 상 어려운 점을 포럼에 등록된 메일로 발송 (이전 PULL REQUEST에 대한 답변에 의거)
-
-# 활동내역 4
-
-Pike홈페이지의 튜토리얼 페이지 왼쪽 쏠림현상을 우리가 직접 수정하려고 시도했음
-
-과정은 템플릿 비율문제라고 판단하여 HTML을 수정했으나
-결과적으로 그 문제가 아니었음 정확한 이유를 모르겠습니다.
-아마 그래서 PIKE에서도 아직까지 수정이 되지 않은것 같습니다.
+- PIKE 홈페이지의 왼쪽 쏠림현상을 수정하기 위해 HTML 소스 수정 시도
